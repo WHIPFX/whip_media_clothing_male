@@ -10,7 +10,7 @@ lua54 'yes'
 
 -- A MEDIA PACK. whip's pictures, videos and map live apart from whip_core, because a player's game downloads each
 -- resource as ONE file, and again in full whenever anything inside it changes, and whip_core changes often. One pack
--- per category, at most 256 MB each (Josh, 30 Oct 2026), so a change to one category is downloaded again for that
+-- per category, at most 256 MB each, so a change to one category is downloaded again for that
 -- pack alone. whip_core never names a pack: its shared/assets_index.lua (made by whip_core/dev/assets_index.mjs from
 -- the packs' folders) says which holds what. Run that again after moving files between packs.
 --
