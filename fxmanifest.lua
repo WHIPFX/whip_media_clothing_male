@@ -4,7 +4,7 @@ game 'gta5'
 name 'whip_media_clothing_male'
 author 'Whippy'
 description 'whip\'s clothing pictures for the character editor: the male body.'
-version '1.0.0'
+version '1.0.1'
 whip_updates 'WHIPFX/whip_media_clothing_male'   -- whip_core checks this repository's releases for a newer version
 lua54 'yes'
 
